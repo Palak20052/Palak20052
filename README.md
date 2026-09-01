@@ -7,7 +7,7 @@
 
 <p align="left"> <a href="https://twitter.com/palakpreet2324" target="blank"><img src="https://img.shields.io/twitter/follow/palakpreet2324?logo=twitter&style=for-the-badge" alt="palakpreet2324" /></a> </p>
 
-- 🔭 I’m currently working on [Mintellect](https://github.com/Amplificable-Solutions/Mintellect)
+- 🔭 I’m currently working on [India School of AI]((https://indiaschoolofai.com/))
 
 - 🌱 I’m currently learning **Typescript**
 
